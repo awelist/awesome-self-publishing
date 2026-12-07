@@ -49,6 +49,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Atticus](https://atticus.io/) – Writing and formatting tool for eBooks and print.
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
+- [BookTemplatesPro](https://www.booktemplatespro.com/) – LaTeX interior and cover templates for KDP paperbacks; 11 designs with editable source files, sample PDFs, and setup guides (from $29).
 
 ## Cover Design
 
