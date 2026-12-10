@@ -55,6 +55,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Canva](https://www.canva.com/) – Easy-to-use online design tool with book cover templates.
 - [BookBrush](https://bookbrush.com/) – Cover creator and marketing graphics for authors.
 - [99designs](https://99designs.com/book-cover-design) – Custom book cover contests and designers.
+- [PuzzleBindery Cover Calculator](https://puzzlebindery.com/cover-calculator) – Free KDP paperback cover calculator for spine width, full cover size in inches and pixels, and a PNG layout guide.
 
 ## Marketing & Promotion
 
