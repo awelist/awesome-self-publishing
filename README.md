@@ -47,6 +47,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 
 - [Reedsy Book Editor](https://reedsy.com/write-a-book) – Free online book formatting tool.
 - [Atticus](https://atticus.io/) – Writing and formatting tool for eBooks and print.
+- [BookTemplatesPro](https://www.booktemplatespro.com/) – LaTeX interior and cover templates for KDP paperbacks; 11 designs with editable source files, sample PDFs, and setup guides (from $29).
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
 
