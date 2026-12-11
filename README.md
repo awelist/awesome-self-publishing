@@ -49,6 +49,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Atticus](https://atticus.io/) – Writing and formatting tool for eBooks and print.
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
+- [KDP Readiness Check](https://publishing.co.uk/audit/kdp-readiness/) – Free check of a print PDF or Word file against Amazon KDP's margin rules, page by page, plus layout checks; the report is sent by email.
 
 ## Cover Design
 
