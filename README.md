@@ -40,6 +40,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 ## Print-on-Demand Services
 
 - [IngramSpark](https://www.ingramspark.com/) – Global print and distribution services.
+- [InkCap](https://inkcappdf.com/) – Checks print PDFs for ink coverage, embedded fonts and paperback margins before submission to KDP or IngramSpark.
 - [BookBaby](https://www.bookbaby.com/) – POD, eBook conversion, and distribution.
 - [Blurb](https://www.blurb.com/) – Custom photo and trade books with print-on-demand.
 
