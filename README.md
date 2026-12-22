@@ -83,6 +83,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [ProWritingAid](https://prowritingaid.com/) – Writing coach and editor.
 - [Hemingway Editor](https://hemingwayapp.com/) – App to make your writing bold and clear.
 - [NovelPad](https://novelpad.co/) – Cloud-based novel writing platform.
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) – Draft a novel in scenes and export a Word manuscript for an editor.
 
 ## Legal & Business
 
