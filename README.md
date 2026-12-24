@@ -82,6 +82,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Grammarly](https://www.grammarly.com/) – Grammar and style checker.
 - [ProWritingAid](https://prowritingaid.com/) – Writing coach and editor.
 - [Hemingway Editor](https://hemingwayapp.com/) – App to make your writing bold and clear.
+- [LittleTool](https://littletool.com/) – Free browser-local tools for fiction and web serial authors, covering prose revision, AO3 and Royal Road formatting, LitRPG systems and worldbuilding.
 - [NovelPad](https://novelpad.co/) – Cloud-based novel writing platform.
 
 ## Legal & Business
