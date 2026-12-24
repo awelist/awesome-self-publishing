@@ -63,6 +63,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [StoryOrigin](https://storyoriginapp.com/) – Cross-promotions, email list growth, and ARC distribution.
 - [BookFunnel](https://bookfunnel.com/) – Deliver ARCs, grow your newsletter, and promote books.
 - [Booksprout](https://booksprout.co/) – ARC and review management platform.
+- [GetBookReviews](https://getbookreviews.org/) – Free platform where indie authors list books and offer free copies to readers, who may share honest, voluntary reviews.
 - [Goodreads](https://www.goodreads.com/author/program) – Author profile and community engagement.
 
 ## Distribution & Aggregators
