@@ -48,6 +48,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Reedsy Book Editor](https://reedsy.com/write-a-book) – Free online book formatting tool.
 - [Atticus](https://atticus.io/) – Writing and formatting tool for eBooks and print.
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
+- [DroppedLine](https://spinxix.itch.io/droppedline) – Compares a finished EPUB with its Word manuscript and lists paragraphs, footnotes, text boxes and italics it cannot find.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
 
 ## Cover Design
