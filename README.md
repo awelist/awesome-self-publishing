@@ -48,6 +48,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
 - [Proofwork EPUB Check](https://proofwork-desk.pages.dev/epub/) – Check EPUB 3 contents links for missing anchors and jumps to earlier files in the reading order.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
+- [TrimGuard KDP](https://trimguard.deepfundai.com/) – Browser-local paperback interior PDF preflight and lossless Form XObject bleed/gutter fixer with a free 300 DPI cover spine PNG template.
 
 ## Cover Design
 
