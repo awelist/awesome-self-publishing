@@ -48,6 +48,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [Calibre](https://calibre-ebook.com/) – Open-source eBook management and conversion.
 - [Proofwork EPUB Check](https://proofwork-desk.pages.dev/epub/) – Check EPUB 3 contents links for missing anchors and jumps to earlier files in the reading order.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) – Long-form writing and organization tool.
+- [KDPbook.si](https://kdpbook.si/) – Browser book maker for Amazon KDP coloring books, storybooks, puzzle books and journals, with free marked PDF proofs and paid print-ready PDFs.
 
 ## Cover Design
 
